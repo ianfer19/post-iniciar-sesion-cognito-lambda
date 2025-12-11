@@ -28,5 +28,5 @@ jobs:
       - name: Deploy to AWS Lambda
         run: |
           aws lambda update-function-code \
-            --function-name post-registrarse-cognito-lambda \
+            --function-name post-iniciar-sesion-cognito-lambda \
             --zip-file fileb://function.zip
